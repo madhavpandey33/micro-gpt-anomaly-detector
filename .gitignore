@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Stale agent artifacts
+training_output*.log
+training_output*.txt
+training_monitor.log
+make_sample_svg.py
+training_run.log
