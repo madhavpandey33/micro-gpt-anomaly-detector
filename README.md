@@ -1,3 +1,18 @@
+---
+license: apache-2.0
+tags:
+  - anomaly-detection
+  - filename-analysis
+  - gpt
+  - pure-python
+  - character-level
+  - from-scratch
+language:
+  - en
+library_name: custom
+pipeline_tag: text-classification
+---
+
 # micro-gpt-anomaly-detector
 
 A **zero-dependency, pure-Python** GPT transformer trained to detect anomalous filenames via character-level language modeling. Built on Andrej Karpathy's [micrograd](https://github.com/karpathy/micrograd) / [makemore](https://github.com/karpathy/makemore) philosophy — the entire algorithm in a single file, no PyTorch, no NumPy.
